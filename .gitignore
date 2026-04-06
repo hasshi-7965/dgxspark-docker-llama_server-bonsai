@@ -1,0 +1,14 @@
+# Model weights
+*.gguf
+weights/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / tools
+.vscode/
+.idea/
+.claude/
+*.swp
+*.swo

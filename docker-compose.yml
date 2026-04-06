@@ -1,0 +1,14 @@
+services:
+  llama-server:
+    build: .
+    ports:
+      - "8080:8080"
+    volumes:
+      - ${WEIGHTS_DIR:-~/weights}:/workspace/weights:ro
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
